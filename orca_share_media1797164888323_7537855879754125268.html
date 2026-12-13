@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Freshfield Trace – QR scan mockup</title>
+<meta name="claude:search" content="Mobile mockup of the page shown after scanning the QR code on a Freshfield organic noodle pack, with a switch for the Spinach, Chicken and Mixed Veggies flavours. Shoppers tap through each ingredient’s grower (moong dal, millet, quinoa, vegetables or chicken, and masala spices) to see farmer photo, story, field history, journey and certificates. Resembles a food traceability or digital product passport.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f4f8ef;--card:#fff;--ink:#16301c;--mute:#5f7566;--line:#dfe9d8;--g1:#2f7d32;--g2:#6aa51f;--soft:#eaf4e0;--warn:#fff4d6;--warnink:#8a5a00;--on:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1a12;--card:#17251a;--ink:#e8f2e4;--mute:#9bb2a0;--line:#2a3d2e;--g1:#6fcf74;--g2:#a4d85a;--soft:#1f3323;--warn:#3a3016;--warnink:#f1c867;--on:#0f1a12;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1a12;--card:#17251a;--ink:#e8f2e4;--mute:#9bb2a0;--line:#2a3d2e;--g1:#6fcf74;--g2:#a4d85a;--soft:#1f3323;--warn:#3a3016;--warnink:#f1c867;--on:#0f1a12;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.45}
+.wrap{max-width:430px;margin:0 auto;padding:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:12px}
+h1,h2{margin:0}
+h2{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin-bottom:10px}
+.top{display:flex;align-items:center;justify-content:space-between;padding:12px 16px}
+.brand{font-weight:800;font-size:20px;color:var(--g1)}.brand span{color:var(--g2)}
+.tag{font-size:12px;color:var(--mute)}
+.demo{background:var(--warn);color:var(--warnink);border-radius:10px;padding:7px 10px;font-size:12px;font-weight:600;text-align:center;margin-bottom:12px}
+.sw{display:flex;gap:6px;margin-bottom:12px}
+.sw button{flex:1;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:8px 4px;font-size:13px;font-weight:700;cursor:pointer}
+.sw button[aria-pressed="true"]{background:var(--ink);color:var(--card);border-color:var(--ink)}
+.hero h1{font-size:20px;margin:6px 0 4px}
+.flav{display:inline-block;color:#fff;border-radius:99px;font-size:12px;font-weight:700;padding:3px 11px;letter-spacing:.03em}
+.mix{display:flex;height:10px;border-radius:99px;overflow:hidden;margin:12px 0 6px}
+.legend{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12px;color:var(--mute)}
+.legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:4px}
+.chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:8px;margin-bottom:6px}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:6px 12px;font-size:13px;font-weight:600;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--g1);border-color:var(--g1);color:var(--on)}
+.farmer{display:flex;gap:14px;align-items:center}
+.photo{cursor:pointer;width:88px;height:88px;border-radius:50%;flex:none;border:3px solid var(--g2);background:var(--soft);overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover}
+.farmer h1{font-size:20px}
+.pill{display:inline-block;font-size:12px;background:var(--soft);color:var(--g1);border-radius:99px;padding:3px 10px;margin:6px 6px 0 0;font-weight:600}
+.story{background:var(--soft);border-radius:14px;padding:12px 14px;margin-top:14px;font-style:italic;font-size:14.5px}
+.sub{font-size:12px;color:var(--mute);margin:14px 0 6px;font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.rot{display:flex;gap:8px}
+.rot div{flex:1;border:1px solid var(--line);border-radius:12px;padding:8px;font-size:12.5px;text-align:center}
+.rot .now{background:var(--soft);border-color:var(--g2)}
+.rot small{display:block;color:var(--mute);font-size:11px}
+.rot strong{display:block;font-size:13.5px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px;font-size:13px}
+.facts div{background:var(--bg);border-radius:10px;padding:8px 10px}
+.facts small{display:block;color:var(--mute);font-size:11px}
+.step{display:flex;gap:12px;position:relative;padding-bottom:12px}
+.step:not(:last-child):before{content:"";position:absolute;left:11px;top:24px;bottom:0;width:2px;background:var(--line)}
+.dot{width:24px;height:24px;border-radius:50%;background:var(--g1);color:var(--on);font-size:12px;display:flex;align-items:center;justify-content:center;flex:none;font-weight:700}
+.step b{font-size:14px}.step span{display:block;font-size:12.5px;color:var(--mute)}
+.cert{display:flex;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.cert:first-of-type{border-top:0}
+.badge{width:44px;height:44px;border-radius:12px;background:var(--soft);display:flex;align-items:center;justify-content:center;flex:none;color:var(--g1)}
+.cert b{font-size:14px}.cert span{display:block;font-size:12px;color:var(--mute)}
+.pm .hint{display:none}
+.foot{text-align:center;font-size:11.5px;color:var(--mute);padding:6px 0 18px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card top"><div class="brand">Fresh<span>Field</span></div><div class="tag">চেনা স্বাদ, নতুন পুষ্টিগুণে</div></div>
+  <div class="demo">ILLUSTRATIVE EXAMPLE – DEMO BATCHES, FICTIONAL FARMERS</div>
+  <div style="text-align:right;margin:-4px 0 8px"><button type="button" class="chip" onclick="document.body.classList.toggle('pm');this.textContent=document.body.classList.contains('pm')?'Show edit tips':'Hide edit tips'">Hide edit tips</button></div>
+  <div class="sw" id="sw" role="group" aria-label="Preview a flavour"></div>
+  <div class="card hero" id="hero"></div>
+  <div class="card"><h2>Know the farmers who grew your food</h2><div class="chips" id="chips" role="group" aria-label="Choose an ingredient"></div><div id="detail"></div></div>
+  <div class="card"><h2>Journey of this batch</h2><div id="jny"></div></div>
+  <div class="card"><h2>Certificates and lab reports</h2><div id="certs"></div></div>
+  <div class="foot">Example data for course project MKT344</div>
+</div>
+<script>
+function av(s,c,sh,h){return '<svg viewBox="0 0 100 100" width="100%" height="100%" role="img" aria-label="Placeholder portrait"><rect width="100" height="100" fill="#cfe6b8"/><circle cx="50" cy="42" r="17" fill="'+s+'"/><path d="M29 40c1-20 41-20 42 0-9-7-33-7-42 0z" fill="'+c+'"/><path d="M33 52c0 14 34 14 34 0-8 6-26 6-34 0z" fill="'+h+'" opacity=".85"/><path d="M16 100c2-27 66-27 68 0z" fill="'+sh+'"/></svg>';}
+var R=["Plot","Harvested"];
+var G={
+moong:{k:"Moong dal",name:"Md. Abdul Karim",place:"Kalapara, Patuakhali",pills:["12 yrs farming","Organic since 2023"],story:"I plant moong after the Aman rice is cut. The soil rests and gets its nitrogen back. No chemical sprays, just compost.",rot:[["Early 2025","Sesame"],["Jul–Nov 2025","Aman rice"],["2026 · this batch","Moong dal"]],f:[["Plot","1.2 acres, loamy"],["Harvested","14 Mar 2026"]],a:av("#b9825a","#d94f3d","#4f8a3a","#5b4a3a")},
+millet:{k:"Millet",name:"Nazma Khatun",place:"Char Bamandanga, Kurigram",pills:["Kaon (foxtail millet)","Char-land grower"],story:"Kaon was my grandmother’s grain. It grows on our sandy char with very little water, so we keep it alive for the family and now for Freshfield.",rot:[["Mar–Jul 2025","Groundnut"],["Jul–Oct 2025","Flood fallow"],["Nov 2025–Apr 2026","Kaon millet"]],f:[["Plot","0.8 acre, sandy char"],["Harvested","Apr 2026"]],a:av("#a8734d","#2f6f8f","#c9a227","#2b2b2b")},
+quinoa:{k:"Quinoa",name:"Mizanur Rahman",place:"Hatura, Lalmonirhat",pills:["Quinoa pioneer","2nd season"],story:"We sow quinoa in mid-November and harvest in March. It was new to our village, and it grows well in our dry winter.",rot:[["Dec 2024–Mar 2025","Potato"],["Jul–Nov 2025","Aman rice"],["Nov 2025–Mar 2026","Quinoa"]],f:[["Plot","55 decimals"],["Harvested","Mid-Mar 2026"]],a:av("#b07a52","#e8e2d0","#7a5aa6","#6b6b6b")},
+spinach:{k:"Spinach",name:"Shirin Akter",place:"Nilphamari Sadar",pills:["Palong shak grower","Women’s farm group"],story:"Spinach is our winter crop. We pick the leaves by hand in the morning, and they are sun-dried and ground into powder within a day.",rot:[["Dec 2024–Feb 2025","Potato"],["Jul–Nov 2025","Aman rice"],["Oct 2026 · this batch","Spinach"]],f:[["Plot","20 decimals"],["Harvested","Oct 2026"]],a:av("#c08a62","#2f9a7a","#d9742b","#2b2b2b")},
+tomato:{k:"Tomato",name:"Hasina Begum",place:"Chitalmari, Bagerhat",pills:["Tomato belt grower","Organic since 2024"],story:"Chitalmari is known for tomatoes. I rotate with rice and green manure so the soil stays clean, and I grow them without synthetic sprays.",rot:[["Winter 2024–25","Boro rice"],["Summer 2025","Dhaincha green manure"],["Winter 2026 · this batch","Tomato"]],f:[["Plot","30 decimals"],["Harvested","Nov–Dec 2026"]],a:av("#b57d55","#c0392b","#2e8b7a","#3a3a3a")},
+carrot:{k:"Carrot",name:"Kamrul Hasan",place:"Churamankati, Jashore",pills:["Jashore vegetable belt","Organic since 2024"],story:"Jashore sends vegetables all over the country. Carrots like our loose soil, and I follow them with a different crop each season.",rot:[["Winter 2024–25","Cauliflower"],["Summer 2025","Okra"],["Winter 2026 · this batch","Carrot"]],f:[["Plot","40 decimals"],["Harvested","Nov–Dec 2026"]],a:av("#a9744d","#e8e8e8","#c26a2b","#3a3a3a")},
+broccoli:{k:"Broccoli",name:"Rina Khatun",place:"Kalia, Narail",pills:["Winter vegetable grower","Women’s farm group"],story:"Broccoli grows well in Narail’s cool winters. We cut the heads at dawn and dry them the same day.",rot:[["Winter 2024–25","Mustard"],["Summer 2025","Aman rice"],["Winter 2026 · this batch","Broccoli"]],f:[["Plot","25 decimals"],["Harvested","Dec 2026"]],a:av("#c28c66","#6a3fa0","#2f8f4f","#2b2b2b")},
+chicken:{k:"Chicken",name:"Md. Shahidul Islam",place:"Partner farm, Kaliakair, Gazipur",pills:["Zero antibiotics","Free range"],story:"My birds roam outside and eat a farm-made meal of maize, spinach and moringa. If one gets sick, we separate it and use herbal care, and it never goes into Freshfield.",rot:[["Placed","Sep 2026"],["Reared","8 weeks free-range"],["Processed","Nov 2026"]],sub:"Flock history",f:[["Flock","1,500 coloured birds"],["Feed","Farm-made meal, no commercial feed"]],a:av("#b57d55","#f2f2f2","#555","#6b6b6b")},
+masala:{k:"Masala",name:"Rafiqul Islam",place:"Nilphamari district",pills:["Turmeric","Chilli","Coriander","Garlic"],story:"Everything in the masala grows within a few villages of mine. We dry the turmeric and chilli in the sun and grind them at the mill.",rot:[["Mar–Jul 2025","Jute"],["Jul–Nov 2025","Aman rice"],["Jan–Apr 2026","Spice beds"]],f:[["Plot","1.5 acres, mixed beds"],["Harvested","Feb–Apr 2026"]],a:av("#a87650","#f2f2f2","#3a6ea5","#8a8a8a"),note:"Only spices grown in Bangladesh. No imported cumin or cardamom."}
+};
+var BASE=["moong","millet","quinoa"];
+var CERT={
+usda:["M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z","USDA Organic","USDA-accredited certifier · valid to Dec 2027"],
+lab:["M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3","Pesticide residue test: Pass","WAFFEN Research Laboratory · report W-2611-0457"],
+gf:["M12 4a5 5 0 1 0 0 10 5 5 0 0 0 0-10zM9 14l-2 7 5-3 5 3-2-7","Gluten-free · No artificial preservatives","Verified for this batch"],
+ab:["M5 12l4 4 10-10","Antibiotic-free farm audit","Zero-antibiotic flock record · Nov 2026"],
+org:["M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z","Organic poultry certification: applied","Chicken seasoning is certified separately from the grains"]
+};
+var F={
+spinach:{n:"Spinach",c:"#2f7d32",t:"Spinach Flavour",batch:"FF-SP-261117",pack:"17 Nov 2026",ing:["spinach"],mix:"Grain flour + spinach powder + farm-grown masala",certs:["usda","lab","gf"],j:[["Harvested on five farms","Patuakhali · Kurigram · Lalmonirhat · Nilphamari"],["Cleaned, milled and lab-sampled","Partner mill · Nov 2026 · residue test taken"],["Blended, extruded and seasoned","Grain flour + spinach powder + farm-grown masala"],["Packed in Gazipur","17 Nov 2026 · QR printed with this batch number"]]},
+chicken:{n:"Chicken",c:"#c0392b",t:"Chicken Flavour",batch:"FF-CK-261117",pack:"17 Nov 2026",ing:["chicken"],certs:["usda","ab","org","lab"],j:[["Grains harvested on four farms","Patuakhali · Kurigram · Lalmonirhat · Nilphamari"],["Chicken stock prepared","Halal-processed at the farm’s partner unit, simmered and spray-dried into stock powder in Gazipur within 24 hours"],["Blended, extruded and seasoned","Grain flour + chicken stock powder + farm-grown masala"],["Packed in Gazipur","17 Nov 2026 · QR printed with this batch number"]]},
+mixed:{n:"Mixed Veggies",c:"#d97706",t:"Mixed Veggies Flavour",batch:"FF-MV-261208",pack:"8 Dec 2026",ing:["tomato","carrot","broccoli"],certs:["usda","lab","gf"],j:[["Harvested on seven farms","Patuakhali · Kurigram · Lalmonirhat · Bagerhat · Jashore · Narail · Nilphamari"],["Vegetables dried and milled","Tomato, carrot and broccoli dehydrated within a day of harvest · Dec 2026"],["Blended, extruded and seasoned","Grain flour + vegetable flakes + farm-grown masala"],["Packed in Gazipur","8 Dec 2026 · QR printed with this batch number"]]}
+};
+var cur="spinach",sel=0;
+var P={};try{P=JSON.parse(localStorage.getItem('ffp')||'{}')}catch(e){}
+function bind(key){
+  var ph=document.getElementById('ph');if(!ph)return;
+  var pick=function(){var i=document.createElement('input');i.type='file';i.accept='image/*';
+    i.onchange=function(){var f=i.files[0];if(!f)return;var r=new FileReader();
+      r.onload=function(){var im=new Image();im.onload=function(){var m=360,k=Math.min(1,m/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=im.width*k;c.height=im.height*k;c.getContext('2d').drawImage(im,0,0,c.width,c.height);P[key]=c.toDataURL('image/jpeg',.85);try{localStorage.setItem('ffp',JSON.stringify(P))}catch(e){}render()};im.src=r.result};r.readAsDataURL(f)};i.click()};
+  ph.onclick=pick;ph.onkeydown=function(e){if(e.key==='Enter')pick()};
+}
+function list(){var f=F[cur];return BASE.concat(f.ing,["masala"])}
+function svgi(p){return '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="'+p+'"/></svg>'}
+function render(){
+  var f=F[cur];
+  document.getElementById('sw').innerHTML="";
+  Object.keys(F).forEach(function(k){var b=document.createElement('button');b.type='button';b.textContent=F[k].n;b.setAttribute('aria-pressed',k===cur);b.onclick=function(){cur=k;sel=0;render()};document.getElementById('sw').appendChild(b)});
+  document.getElementById('hero').innerHTML='<span class="flav" style="background:'+f.c+'">'+f.t.toUpperCase()+'</span><h1>Moong Daal, Quinoa &amp; Millet Noodles</h1><div class="tag">Batch '+f.batch+' · Packed '+f.pack+' · 75 g</div><div class="mix"><i style="width:50%;background:#2f7d32"></i><i style="width:35%;background:#6aa51f"></i><i style="width:15%;background:#e0b43c"></i></div><div class="legend"><span><i style="background:#2f7d32"></i>Moong 50%</span><span><i style="background:#6aa51f"></i>Millet 35%</span><span><i style="background:#e0b43c"></i>Quinoa 15%</span></div>';
+  var L=list(),ch=document.getElementById('chips');ch.innerHTML="";
+  L.forEach(function(k,i){var b=document.createElement('button');b.className='chip';b.type='button';b.textContent=G[k].k;b.setAttribute('aria-pressed',i===sel);b.onclick=function(){sel=i;render()};ch.appendChild(b)});
+  var d=G[L[sel]];
+  document.getElementById('detail').innerHTML='<div class="farmer"><div class="photo" id="ph" role="button" tabindex="0" title="Click to replace photo">'+(P[L[sel]]?'<img alt="Farmer photo" src="'+P[L[sel]]+'">':d.a)+'</div><div><h1>'+d.name+'</h1><div class="tag">'+d.k+' grower · '+d.place+'</div>'+d.pills.map(function(p){return '<span class="pill">'+p+'</span>'}).join('')+'</div></div><div class="story">“'+d.story+'”</div><div class="sub">'+(d.sub||'What this field grew before')+'</div><div class="rot">'+d.rot.map(function(r,j){return '<div class="'+(j==2?'now':'')+'"><small>'+r[0]+'</small><strong>'+r[1]+'</strong></div>'}).join('')+'</div><div class="facts">'+d.f.map(function(x){return '<div><small>'+x[0]+'</small>'+x[1]+'</div>'}).join('')+'</div>'+(d.note?'<div class="tag" style="margin-top:10px">'+d.note+'</div>':'')+'<div class="tag hint" style="margin-top:10px">Tip: click the round photo to replace it with your own image.</div>';
+  bind(L[sel]);
+  document.getElementById('jny').innerHTML=f.j.map(function(s,i){return '<div class="step"'+(i==3?' style="padding-bottom:0"':'')+'><div class="dot">'+(i+1)+'</div><div><b>'+s[0]+'</b><span>'+s[1]+'</span></div></div>'}).join('');
+  document.getElementById('certs').innerHTML=f.certs.map(function(c){var x=CERT[c];return '<div class="cert"><div class="badge">'+svgi(x[0])+'</div><div><b>'+x[1]+'</b><span>'+x[2]+'</span></div></div>'}).join('');
+}
+render();
+</script>
+</body>
+</html>
